@@ -1,2 +1,3 @@
-# blablahn
-D:\VScode\projects\priv
+# blablah
+
+This repository currently serves as a placeholder.
